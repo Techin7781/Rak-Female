@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development</title>
+
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <h3>Rakkkk fanmakkkkkkkk</h3>
+    <h4>เค้าคิดถึงเธอมากๆ!</h4>
+    <h1 id="name"></h1>
+   <button id="sayName">Say My Name</button>
+    
+ 
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+ <img src="88.jpg" alt="รูปภาพของฉัน" width="200">
+  <img src="66.jpg" alt="รูปภาพของฉัน" width="200">
+ <!DOCTYPE html>
+<html lang="th">
+<head>
+    <title>เว็บไซต์ของ[ชื่อของนักศึกษา]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+    <style>
+body {
+            background-color: #d3e6f8;
+            font-family: Itim, sans-serif;
+        }
+        h1 {
+            color: #780b0b;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: center;
+        }
+
+        img {
+            width: 200px;
+            /* กำหนดความกว้างของรูปภาพ */
+            height: 200px;
+            /* กำหนดความสูงของรูปภาพ */
+            border: 10px solid #c65f0a;
+            /* เพิ่มขอบสีฟ้าทึบขนาด 5px */
+            border-radius: 50%;
+            /* ทำให้รูปภาพเป็นวงกลม */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* เพิ่มเงาให้รูปภาพ */
+            display: block;
+            /* จัดให้รูปภาพอยู่คนละบรรทัดกับข้อความ */
+            margin: 20px auto;
+            /* จัดให้อยู่กึ่งกลางหน้าเว็บ */
+        }
+
+        table {
+            width: 80%;
+            /* กำหนดความกว้างของตาราง */
+            border-collapse: collapse;
+            /* รวมเส้นขอบของเซลล์ให้เป็นเส้นเดียว */
+            margin: 20px auto;
+            /* จัดให้อยู่กึ่งกลางหน้าเว็บ */
+            background-color: #bff3f5;
+        }
+        th, td {
+            border: 1px solid #555555;
+            /* เพิ่มเส้นขอบเซลล์ */
+            padding: 12px;
+            /* เพิ่มระยะห่างภายในเซลล์ */
+        }
+        th {
+            background-color: #3498db;
+            /* สีพื้นหลังของหัวตาราง */
+            color: white;
+            /* สีตัวอักษรของหัวตาราง */
+        }
+        tr:nth-child(even) {
+            background-color: #a7d1d3;
+            /* สลับสีพื้นหลังของแถว เพื่อให้อ่านง่ายขึ้น */
+        }
+    </style>
+</head>
+<!DOCTYPE html> <html lang="th"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width, initial-scale=1" /> <title>จดหมายรัก</title> <style> body { margin: 0; font-family: "Prompt", "Noto Sans Thai", system-ui, sans-serif; background: linear-gradient(135deg, #ffe3ec, #fff7fa); min-height: 100vh; display: grid; place-items: center; color: #2d2a2e; } .wrap { text-align: center; padding: 24px; } .btn { appearance: none; border: none; padding: 14px 22px; border-radius: 12px; background: #ff5c8a; color: white; font-size: 16px; cursor: pointer; box-shadow: 0 8px 20px rgba(255, 92, 138, 0.35); transition: transform 0.08s ease, filter 0.2s ease; } .btn:hover { filter: brightness(1.05); } .btn:active { transform: translateY(1px); }
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  backdrop-filter: blur(2px);
+}
+.overlay.show { display: flex; }
+
+.letter {
+  width: min(680px, 92vw);
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+  padding: 24px 22px;
+  position: relative;
+  border: 2px solid #ffd1e0;
+}
+.letter:before {
+  content: "❤";
+  position: absolute;
+  top: -16px; left: 16px;
+  background: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 2px solid #ffd1e0;
+  color: #ff5c8a;
+  font-size: 14px;
+}
+.letter h2 {
+  margin: 0 0 12px;
+  font-weight: 700;
+  color: #ff2e6a;
+  font-size: 22px;
+  text-align: center;
+}
+.content {
+  white-space: pre-wrap;
+  line-height: 1.85;
+  font-size: 16px;
+  color: #2d2a2e;
+  min-height: 10em;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+.ghost {
+  background: transparent;
+  border: 1.5px solid #ff5c8a;
+  color: #ff2e6a;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: #ff2e6a;
+  padding: 6px 8px;
+}
+.hint {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #7a6c75;
+}
+</style> </head> <body> <div class="wrap"> <h1 style="margin:0 0 8px;">กดปุ่มเพื่อเปิดจดหมายรัก</h1> <button class="btn" id="openBtn">เปิดจดหมายรัก</button> <div class="hint">From techin dek kku หลง luk Pee female de ku na kaa</div> </div>
+
+<div class="overlay" id="overlay" aria-hidden="true"> <div class="letter" role="dialog" aria-modal="true" aria-labelledby="title"> <button class="close" id="closeBtn" aria-label="ปิด">×</button> <h2 id="title">จดหมายรักถึงคุณคนพิเศษ</h2> <div class="content" id="letterText"></div> <div class="actions"> <button class="ghost" id="againBtn">อ่านอีกครั้ง</button> <button class="ghost" id="copyBtn">คัดลอกข้อความ</button> </div> </div> </div>
+
+<script> const letter = ` ถึงคนพิเศษของเค้าาาาาาาา,
+
+สวัดดีเค้าชื่อเตชินเค้าอยากจะบอกว่าเค้ารักเธอมากกกกเพิ่งจะผ่านวันเกิดมาเองงงงงงละวันครบรอบด้วยยยยยย ขอให้เธอคบกับเค้านานๆนะเค้ารักเธอมากกกรอของขวัญก่อนนนเดะแปปๆๆรอตั้งหลักได้แปปคิคิ
+เค้าอะตั้งใจทำอันนี้เลยน้าาาาาาอยากเจอเธอแล้ววววอยากจุ๊บอยากกอดคิดถึงเธอมากๆเลยจะคบ2ปีละแปปเดียวเองหึ้ยเธอยุช่วงสอบอยู่่นิ่ตั้งใจอ่านหนังสือน้าเป็นกำลังใจให้สู้ๆน้าแฟนๆยากหน่อยแต่ร่อยแต่เธอทำได้ยุละไอ่เด็กห้องกิ๊บเค้าละเด็กห้องบ๊วย
+แต่ได้มารักกันพรมลิขิตจังว่ามะคิคิ รึเธอลิขิตห๊ะ แต่ตกหลุดรักเธอนะตอนนั้นเธอสวยสุดๆตอนนี้ก็สวยคิคิ, (น้องเตชินทร์มีแฟนเป็นรุ่นพี่ฟีเมล) `;
+
+const openBtn = document.getElementById('openBtn');
+const overlay = document.getElementById('overlay');
+const closeBtn = document.getElementById('closeBtn');
+const againBtn = document.getElementById('againBtn');
+const copyBtn  = document.getElementById('copyBtn');
+const letterText = document.getElementById('letterText');
+
+let timer = null;
+
+function typeWriter(text, node, speed = 22) {
+  clearInterval(timer);
+  node.textContent = '';
+  let i = 0;
+  timer = setInterval(() => {
+    node.textContent += text.charAt(i++);
+    if (i >= text.length) clearInterval(timer);
+  }, speed);
+}
+
+function openLetter() {
+  overlay.classList.add('show');
+  overlay.setAttribute('aria-hidden', 'false');
+  typeWriter(letter, letterText);
+}
+
+function closeLetter() {
+  overlay.classList.remove('show');
+  overlay.setAttribute('aria-hidden', 'true');
+  clearInterval(timer);
+}
+
+openBtn.addEventListener('click', openLetter);
+closeBtn.addEventListener('click', closeLetter);
+overlay.addEventListener('click', (e) => {
+  if (e.target === overlay) closeLetter();
+});
+againBtn.addEventListener('click', () => typeWriter(letter, letterText));
+copyBtn.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(letter.trim());
+    copyBtn.textContent = 'คัดลอกแล้ว ✓';
+    setTimeout(() => (copyBtn.textContent = 'คัดลอกข้อความ'), 1400);
+  } catch {
+    alert('คัดลอกไม่สำเร็จ โปรดลองอีกครั้ง');
+  }
+});
+
+// ปุ่ม Esc เพื่อปิด
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && overlay.classList.contains('show')) {
+    closeLetter();
+  }
+});
+</script> 
+</body> 
+</html>
